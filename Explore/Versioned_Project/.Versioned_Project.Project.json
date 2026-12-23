@@ -4,7 +4,7 @@
     "idmcRelease" : null,
     "productRelease" : null,
     "id" : "6UsaRm0Nj33gIaEZ9davsp",
-    "name" : "Versioned_Project_Renamed",
+    "name" : "Versioned_Project",
     "type" : "Project",
     "metadata" : {
       "modelVersion" : {
@@ -21,7 +21,7 @@
     }
   },
   "dataFileExtension" : "json",
-  "updateTime" : "2026-12-23T05:35:47.128Z",
+  "updateTime" : "2026-12-23T05:35:58.788Z",
   "objectRefs" : [ ],
   "readableFileExtension" : null,
   "readableFilePresent" : false
